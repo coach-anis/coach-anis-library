@@ -357,5 +357,6 @@ window.bookTocImages = {
   ],
   "nasm certified nutrition coach": [
     "images/toc/nasm-certified-nutrition-coach-1.jpg"
-  ]
+  ],
+  "manual of structural kinesiology": ["images/toc/manual-structural-kinesiology-1.jpg", "images/toc/manual-structural-kinesiology-2.jpg"]
 };
