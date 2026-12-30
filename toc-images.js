@@ -354,5 +354,8 @@ window.bookTocImages = {
   "glute lab": [
     "images/toc/glute-lab-1.jpg",
     "images/toc/glute-lab-2.jpg"
+  ],
+  "nasm certified nutrition coach": [
+    "images/toc/nasm-certified-nutrition-coach-1.jpg"
   ]
 };
