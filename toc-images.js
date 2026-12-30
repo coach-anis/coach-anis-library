@@ -359,5 +359,6 @@ window.bookTocImages = {
     "images/toc/nasm-certified-nutrition-coach-1.jpg"
   ],
   "manual of structural kinesiology": ["images/toc/manual-structural-kinesiology-1.jpg", "images/toc/manual-structural-kinesiology-2.jpg"],
-  "foundations of exercise mechanics": ["images/toc/foundations-of-exercise-mechanics-1.jpg"]
+  "foundations of exercise mechanics": ["images/toc/foundations-of-exercise-mechanics-1.jpg"],
+  "atlas of muscle biomechanics: glutes and hip": ["images/toc/atlas-glutes-hip-1.jpg", "images/toc/atlas-glutes-hip-2.jpg", "images/toc/atlas-glutes-hip-3.jpg", "images/toc/atlas-glutes-hip-4.jpg", "images/toc/atlas-glutes-hip-5.jpg", "images/toc/atlas-glutes-hip-6.jpg"]
 };
